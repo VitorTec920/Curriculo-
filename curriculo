@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Curriculo</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+
+    <h1>Curriculo</h1>
+
+    <p>Bem-vindo à minha página pessoal, Me chamo vitor oliveira,sou tecnico em desenvilvimento de sistemas</p>
+
+    <h2>Sobre mim</h2>
+    <p>estou no meu ultimo ano de curso tecnico Do ensino medio escolar
+        Moro em Sao paulo,Poa
+        
+    </p>
+    <h2> Cursos:</h2>
+     <p> Ingles: Nivel Intermediario.
+    Se formando em Tecnico de Desenvolvimento de sistema
+     </p>
+    <h2>Contato</h2>
+    <p>Email: vitoroliveiradasilva522@gmail.com/p>
+
+    
+
+</body>
+</html>
+.
+
+  
